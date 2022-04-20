@@ -8,3 +8,8 @@
 * [https://github.com/douggilliland/Linux-68k/tree/master/TG68_AMR_Software/Bootloader_Firmware Bootloader code]
 * [https://github.com/douggilliland/Linux-68k/tree/master/TG68_AMR_Software/Firmware_Common Firmware]
 * [https://github.com/douggilliland/Linux-68k/wiki/68000-Software-Development-Toolchain#68000-books 68000 Books]
+
+= Build Environment =
+
+* Using a [https://linuxmint.com/ Linux (Mint)] [https://www.virtualbox.org/ VirtualBox] under Windows 10 to develop code for the PDP-8
+* Could not get Shared Folder transfers to work to the Windows machine so transferring build through this repo
