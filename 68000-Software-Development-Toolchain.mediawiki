@@ -5,11 +5,11 @@
 ** Could not get Shared Folder transfers to work to the Windows machine so transferring build through this repo
 * [https://github.com/douggilliland/Retro-Computers/tree/master/68000 Main 68000 repository]
 
-== TG68_AMR Build Tools ==
+= TG68_AMR Build Tools =
 
 * [[TG68_AMR Build Tools]]
 
-== TS2 Build Tools ==
+= TS2 Build Tools =
 
 * [[TS2 Build Tools]]
 
