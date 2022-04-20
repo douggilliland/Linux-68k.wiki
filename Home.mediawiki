@@ -83,6 +83,12 @@
 ** [https://github.com/douggilliland/Linux-68k/tree/master/pdp8/OpenCores_Disk_Images OpenCores Disk Images]
 * [https://github.com/douggilliland/Linux-68k/tree/master/pdp8/8bc B Compiler]
 
+=== PDP-8 Books ===
+
+* [https://archive.org/details/manualzilla-id-5778321/page/n3/mode/2up PDP-8 opcodes]
+* [https://archive.org/details/bitsavers_decpdp8pdp65_17949127/page/n13/mode/2up F-81 PDP-8 Brochure Mar65]
+* [https://archive.org/details/bitsavers_decpdp8pdpokMay66_22437012 F-85 PDP-8 Users Handbook May66]
+
 == PDP-11 Software Development Toolchain ==
 
 * [https://github.com/douggilliland/Linux-68k/tree/master/vasm vasm PDP-11 Assembler]
