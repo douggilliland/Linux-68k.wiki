@@ -3,9 +3,11 @@
 These are tools for developing software for the AMR_68 design
 
 * [https://hackaday.io/project/174679-68k-cpu-with-frame-buffer-on-fpga 68000 with Frame Buffer] - Hackaday Project page
-* AMR 68000 Build
 ** 68000 CPU
 ** Frame Buffer
+** SD Card
+** Video Display Unit
+** Serial port
 
 = Card Specific Code =
 
