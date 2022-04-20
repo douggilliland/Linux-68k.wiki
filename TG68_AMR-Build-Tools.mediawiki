@@ -31,11 +31,22 @@ These are tools for developing software for the AMR_68 design
 
 = 68000 Operating Systems =
 
+Several Operating Systems
+
+* uClinux
+* EmuTOS
+* CP/M-68
+
+== uClinux Operating System ==
+
 * [https://www.bigmessowires.com/2014/11/06/building-uclinux-for-a-68000-target/ Building uClinux for a 68000 Target]
 ** [https://sourceforge.net/projects/uclinux/ uClinux Sourceforge]
 ** [https://www.youtube.com/watch?v=hgWZDSXkC58&feature=emb_logo 68000 booting uClinux 2.4.x (with 4Gb sdhc card)] - YouTube video
 ** [https://www.embeddedrelated.com/showthread/comp.arch.embedded/34824-1.php Minimal hardware requirement for uClinux]
 ** [https://code.google.com/archive/p/m68k/downloads Linux toolchain for the MC68000 CPU - gcc] (Linux - uClinux/MC68000)
+
+== EmuTOS Operating System ==
+
 * [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/EmuTOS EmuTOS]
 ** [https://sourceforge.net/projects/emutos/ EmuTOS] - Free operating system for Atari computers, and more
 
