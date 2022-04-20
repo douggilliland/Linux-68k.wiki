@@ -7,9 +7,3 @@
 ** [[PDP-8|PDP-8 Software Development Toolchain]]
 ** [[PDP-11|PDP-11 Software Development Toolchain]]
 * Run on Linux Virtual Machine under VirtualBox
-
-== PDP-11 Software Development Toolchain ==
-
-* [https://github.com/douggilliland/Linux-68k/tree/master/vasm vasm PDP-11 Assembler]
-** [http://sun.hasenbraten.de/vasm/ vasm docs]
-* [https://github.com/douggilliland/Linux-68k/tree/master/DiskBuilds PDP-11 Disk Images]
