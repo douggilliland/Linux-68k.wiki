@@ -12,7 +12,7 @@
 * Could not get Shared Folder transfers to work to the Windows machine so transferring build through this repo
 * [https://github.com/douggilliland/Retro-Computers/tree/master/68000/Dev%20Tools/GCC_m68k-elf-toolchain Instructions to build GCC cross tools]
 
-= TeeSide 2 Assembly =
+= 68000 Assembly Language Programming =
 
 * [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/vasm vasm]
 * [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/as68k as68k]
@@ -21,7 +21,7 @@
 * [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/TS2_FPGA/testser testser]
 * [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/68000_Assembly_Code/FizzBuzz FizzBuzz assembly code]
 
-= TeeSide 2 BASIC =
+= 68000 BASIC =
 
 * [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/TS2_FPGA/ehbasic Lee Davidson's Enhanced BASIC]
 * [https://github.com/douggilliland/Retro-Computers/tree/master/68000/TS2_FPGA/TinyBASIC68 TinyBASIC68] - Gordon Brandly's Tiny BASIC v1.0
@@ -32,7 +32,7 @@
 *** Type LOAD on VDU port
 * [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/BASIC MANDLEBRT.BAS]
 
-= TeeSide 2 C Compiler =
+= 68000 C Compiler =
 
 * [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/GCC_m68k-elf-toolchain GCC_m68k-elf-toolchain]
 ** [https://github.com/douggilliland/Retro-Computers/blob/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/toolchain.txt GCC Toolchain]
@@ -50,7 +50,7 @@
 ** [https://github.com/llvm/llvm-project/tree/main/llvm/lib/Target LLVM Project]
 ** [https://llvm.org/docs/GettingStarted.html#getting-started-with-llvm Getting Started with LLVM]
 
-= Operating Systems =
+= 68000 Operating Systems =
 
 * [https://www.bigmessowires.com/2014/11/06/building-uclinux-for-a-68000-target/ Building uClinux for a 68000 Target]
 ** [https://sourceforge.net/projects/uclinux/ uClinux Sourceforge]
@@ -63,7 +63,7 @@
 ** [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Docs/CPM-68K CPM-68k docs]
 ** [https://github.com/dwildie/cpm-68k cpm-68k]
 
-===== TeeSide 2 FORTH =====
+===== 68000 FORTH =====
 
 * [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/FORTH Portable FORTH]
 
