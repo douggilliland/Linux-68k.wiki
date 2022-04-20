@@ -15,7 +15,7 @@
 
 = 68000 Books =
 
-== Architecture ==
+== 68000 Architecture Books ==
 
 * [https://archive.org/details/68000microproces00trie The 68000 microprocessor : architecture, software, and interfacing techniques] by Triebel, Walter A; Avtar Singh
 * [https://archive.org/details/Mastering_the_68000_Microprocessor Mastering the 68000 Microprocessor] by Johnson
@@ -24,7 +24,7 @@
 * [https://archive.org/details/microprocessor-systems-design-68000-hardware-software-and-interfacing-3e Microprocessor Systems Design - 68000 Hardware Software And Interfacing 3rd Edition] by Alan Clements
 * [https://archive.org/details/mc68000userman9thedmotorolaindextext MC 68000 User Man 9th ED Motorola Index+ Text] by Motorola
 
-== Assembly Language Programming ==
+== 68000 Assembly Language Programming Books ==
 
 * [https://archive.org/details/programming6800000will Programming the 68000] by Williams, Steve
 * [https://archive.org/details/m680001632bitmic0000unse M68000 16/32 bit-microprocessor : programmer's reference manual]
