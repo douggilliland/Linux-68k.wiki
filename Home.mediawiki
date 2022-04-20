@@ -9,4 +9,6 @@
 
 = Build Environment =
 
-* Run on Linux Virtual Machine under [https://www.virtualbox.org/ VirtualBox]
+* Using a [https://linuxmint.com/ Linux (Mint)] [https://www.virtualbox.org/ VirtualBox] under Windows 10 to develop code for the 68000 CPU
+** Could not get Shared Folder transfers to work to the Windows machine so transferring build through this repo
+* [https://github.com/douggilliland/Retro-Computers/tree/master/68000 Main 68000 repository]
