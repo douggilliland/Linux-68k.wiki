@@ -10,7 +10,7 @@ These are tools for developing software for the AMR_68 design
 *** Stored in SDRAM
 ** PS/2 Keyboard and Mouse support
 ** SD Card support
-** Loads S Records file
+*** Loads S Records file
 
 = Card Specific Code =
 
