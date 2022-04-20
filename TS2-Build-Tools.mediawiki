@@ -43,3 +43,4 @@
 ** TS2 is the Teeside 68000 CPU build
 * [https://github.com/douggilliland/Retro-Computers/tree/master/68000/ReferenceDesigns/MECB MECB] Motorola Educational Computer Board
 * [https://franke.ms/cex GodBolt 68k C Compiler]
+* [https://github.com/douggilliland/Linux-68k/wiki/68000-Software-Development-Toolchain#68000-books 68000 Books]
