@@ -2,7 +2,7 @@
 
 = Software Development Toolchains =
 
-Software Development Toolchains for
+GCC Toolchains for compiling/assembling code:
 
 * [[68000 Software Development Toolchain|68000]]
 * [[PDP-8 Software Development Toolchain|PDP-8]]
