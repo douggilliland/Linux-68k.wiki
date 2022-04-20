@@ -58,8 +58,7 @@
 * [https://archive.org/details/Mastering_the_68000_Microprocessor Mastering the 68000 Microprocessor by Johnson]
 * [https://archive.org/details/68000microproces00jame The 68000 microprocessor : hardware and software principles and applications by Antonakos, James L]
 * [https://archive.org/details/microprocessorsy0002clem Microprocessor systems design : 68000 hardware, software, and interfacing by Clements, Alan]
-* [https://archive.org/details/microprocessor-systems-design-68000-hardware-software-and-interfacing-3e Microprocessor Systems Design - 68000 Hardware Software And Interfacing 3rd Edition
-by Alan Clements]
+* [https://archive.org/details/microprocessor-systems-design-68000-hardware-software-and-interfacing-3e Microprocessor Systems Design - 68000 Hardware Software And Interfacing 3rd Edition by Alan Clements]
 * [https://archive.org/details/programming6800000will Programming the 68000 by Williams, Steve]
 * [https://archive.org/details/m680001632bitmic0000unse M68000 16/32 bit-microprocessor : programmer's reference manual]
 * [https://archive.org/details/68000assemblylan00kane 68000 assembly language programming by Kane, Gerry]
