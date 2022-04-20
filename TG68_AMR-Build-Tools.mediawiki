@@ -13,6 +13,8 @@ These are tools for developing software for the AMR_68 design
 
 * [https://github.com/douggilliland/Linux-68k/tree/master/TG68_AMR_Software/Apps Application Code]
 * [https://github.com/douggilliland/Linux-68k/tree/master/TG68_AMR_Software/Bootloader_Firmware Bootloader code]
+** [https://github.com/douggilliland/Linux-68k/tree/master/TG68_AMR_Software/Bootloader_Firmware/rs232_bootstrap Serial port boot]
+** [https://github.com/douggilliland/Linux-68k/tree/master/TG68_AMR_Software/Bootloader_Firmware/sd_bootstrap SD card boot]
 * [https://github.com/douggilliland/Linux-68k/tree/master/TG68_AMR_Software/Firmware_Common Firmware]
 
 = Links =
