@@ -7,6 +7,8 @@
 
 == TG68_AMR Build Tools ==
 
+[[TG68_AMR Build Tools]]
+
 * [https://hackaday.io/project/174679-68k-cpu-with-frame-buffer-on-fpga 68000 with Frame Buffer] - Hackaday Project page
 * AMR Build
 ** 68000 CPU
