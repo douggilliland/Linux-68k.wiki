@@ -5,7 +5,7 @@
 ** Could not get Shared Folder transfers to work to the Windows machine so transferring build through this repo
 * [https://github.com/douggilliland/Retro-Computers/tree/master/68000 Main 68000 repository]
 
-== TG68_AMR Build ==
+== TG68_AMR Build Tools ==
 
 * [https://hackaday.io/project/174679-68k-cpu-with-frame-buffer-on-fpga 68000 with Frame Buffer] - Hackaday Project page
 * AMR Build
@@ -15,7 +15,7 @@
 * [https://github.com/douggilliland/Linux-68k/tree/master/TG68_AMR_Software/Bootloader_Firmware Bootloader code]
 * [https://github.com/douggilliland/Linux-68k/tree/master/TG68_AMR_Software/Firmware_Common Firmware]
 
-== TS2 Build ==
+== TS2 Build Tools ==
 
 * [https://hackaday.io/project/173678-retro-68000-cpu-in-an-fpga Retro 68000 CPU in an FPGA] - Hackaday Project page
 ** [https://hackaday.io/project/173678-retro-68000-cpu-in-an-fpga/log/182141-building-tutor-with-gcc-toolchain Building TUTOR with GCC Toolchain]
