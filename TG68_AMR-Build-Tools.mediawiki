@@ -6,7 +6,8 @@ These are tools for developing software for the AMR_68 design
 ** 68000 CPU
 ** Frame Buffer
 ** SD Card
-** Video Display Unit
+** Video Display Unit (on VGA)
+** PS/2 keyboard
 ** Serial port
 
 = Card Specific Code =
