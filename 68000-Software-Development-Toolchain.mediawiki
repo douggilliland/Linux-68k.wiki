@@ -24,7 +24,7 @@
 * [https://github.com/douggilliland/Retro-Computers/tree/master/68000/Dev%20Tools/GCC_m68k-elf-toolchain Instructions to build GCC cross tools]
 * [https://github.com/douggilliland/Linux-68k/tree/master/TS2 TS2 Software]
 
-=== MECB ===
+=== Motorola Educational Computer Board (MECB) ===
 
 * Original hardware that the TS2 build ran on
 * [https://raw.githubusercontent.com/douggilliland/Retro-Computers/master/68000/ReferenceDesigns/MECB/MecbManual.pdf MECB User Manual] - Contains Tutor operation instructions
