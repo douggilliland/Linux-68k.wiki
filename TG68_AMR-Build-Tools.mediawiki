@@ -7,3 +7,4 @@
 * [https://github.com/douggilliland/Linux-68k/tree/master/TG68_AMR_Software/Apps Application Code]
 * [https://github.com/douggilliland/Linux-68k/tree/master/TG68_AMR_Software/Bootloader_Firmware Bootloader code]
 * [https://github.com/douggilliland/Linux-68k/tree/master/TG68_AMR_Software/Firmware_Common Firmware]
+* [https://github.com/douggilliland/Linux-68k/wiki/68000-Software-Development-Toolchain#68000-books 68000 Books]
