@@ -15,11 +15,17 @@
 
 = 68000 Books =
 
+== Architecture ==
+
 * [https://archive.org/details/68000microproces00trie The 68000 microprocessor : architecture, software, and interfacing techniques] by Triebel, Walter A; Avtar Singh
 * [https://archive.org/details/Mastering_the_68000_Microprocessor Mastering the 68000 Microprocessor] by Johnson
 * [https://archive.org/details/68000microproces00jame The 68000 microprocessor : hardware and software principles and applications] by Antonakos, James L
 * [https://archive.org/details/microprocessorsy0002clem Microprocessor systems design : 68000 hardware, software, and interfacing] by Clements, Alan
 * [https://archive.org/details/microprocessor-systems-design-68000-hardware-software-and-interfacing-3e Microprocessor Systems Design - 68000 Hardware Software And Interfacing 3rd Edition] by Alan Clements
+* [https://archive.org/details/mc68000userman9thedmotorolaindextext MC 68000 User Man 9th ED Motorola Index+ Text] by Motorola
+
+== Assembly Language Programming ==
+
 * [https://archive.org/details/programming6800000will Programming the 68000] by Williams, Steve
 * [https://archive.org/details/m680001632bitmic0000unse M68000 16/32 bit-microprocessor : programmer's reference manual]
 * [https://archive.org/details/68000assemblylan00kane 68000 assembly language programming] by Kane, Gerry
@@ -27,4 +33,3 @@
 * [https://archive.org/details/68000assemblylan00leve 68000 assembly language programming] by Leventhal, Lance A
 * [https://archive.org/details/programmingm68000000king_q4g7 Programming the M68000] by King, Tim
 * [https://archive.org/details/mc68000assemblyl0000bram MC68000 assembly language programming] by Bramer, Brian
-* [https://archive.org/details/mc68000userman9thedmotorolaindextext MC 68000 User Man 9th ED Motorola Index+ Text] by Motorola
