@@ -13,7 +13,7 @@ These are tools for developing software for the AMR_68 design
 * [https://github.com/douggilliland/Linux-68k/tree/master/TG68_AMR_Software/Bootloader_Firmware Bootloader code]
 * [https://github.com/douggilliland/Linux-68k/tree/master/TG68_AMR_Software/Firmware_Common Firmware]
 
-= TG68_AMR Links =
+= Links =
 
 * [http://retroramblings.net/?page_id=770 AMR's TG68 Experiments] - Original design
 * [https://github.com/douggilliland/Retro-Computers/tree/master/68000/TG68_AMR My GitHub page]
