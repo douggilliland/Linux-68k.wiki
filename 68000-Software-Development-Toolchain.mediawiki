@@ -7,11 +7,11 @@
 
 == TG68_AMR Build Tools ==
 
-[[TG68_AMR Build Tools]]
+* [[TG68_AMR Build Tools]]
 
 == TS2 Build Tools ==
 
-[[TS2 Build Tools]]
+* [[TS2 Build Tools]]
 
 = 68000 Books =
 
