@@ -1,21 +1,50 @@
 = TS2 Build Tools =
 
-[[TS2 Build Tools]]
-
 * [https://hackaday.io/project/173678-retro-68000-cpu-in-an-fpga Retro 68000 CPU in an FPGA] - Hackaday Project page
 ** [https://hackaday.io/project/173678-retro-68000-cpu-in-an-fpga/log/182141-building-tutor-with-gcc-toolchain Building TUTOR with GCC Toolchain]
 * [https://github.com/douggilliland/MultiComp/wiki 68000 FPGA] - MultiComp derivative - VHDL code
 * [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 RETRO-EP4CE15] - FPGA Wiki page
-* [https://github.com/douggilliland/Retro-Computers/tree/master/68000/Dev%20Tools/GCC_m68k-elf-toolchain Instructions to build GCC cross tools]
 * [https://github.com/douggilliland/Linux-68k/tree/master/TS2 TS2 Software]
 
 = Build Environment =
 
 * Using a [https://linuxmint.com/ Linux (Mint)] [https://www.virtualbox.org/ VirtualBox] under Windows 10 to develop code for the PDP-8
 * Could not get Shared Folder transfers to work to the Windows machine so transferring build through this repo
+* [https://github.com/douggilliland/Retro-Computers/tree/master/68000/Dev%20Tools/GCC_m68k-elf-toolchain Instructions to build GCC cross tools]
 
-= C Compilers =
+= TeeSide 2 Assembly =
 
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/vasm vasm]
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/as68k as68k]
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/Easy68K Easy68K]
+* [http://tigcc.ticalc.org/doc/gnuasm.html The GNU Assembler]
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/TS2_FPGA/testser testser]
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/68000_Assembly_Code/FizzBuzz FizzBuzz assembly code]
+
+= TeeSide 2 BASIC =
+
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/TS2_FPGA/ehbasic Lee Davidson's Enhanced BASIC]
+* [https://github.com/douggilliland/Retro-Computers/tree/master/68000/TS2_FPGA/TinyBASIC68 TinyBASIC68] - Gordon Brandly's Tiny BASIC v1.0
+** Copy/paste S1/S9 records from [https://github.com/douggilliland/Retro-Computers/blob/master/68000/MECB/tbi68k12/TBI68K.HEX TBI68K.HEX] into ACIA port
+** JUMP 0900 to run
+** [https://github.com/douggilliland/Retro-Computers/tree/master/68000/MECB/tbi68k12 Tiny Basic] from MECB
+** Includes LOAD and SAVE from/to the Serial port
+*** Type LOAD on VDU port
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/BASIC MANDLEBRT.BAS]
+
+= TeeSide 2 C Compiler =
+
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/GCC_m68k-elf-toolchain GCC_m68k-elf-toolchain]
+** [https://github.com/douggilliland/Retro-Computers/blob/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/toolchain.txt GCC Toolchain]
+** [https://gnutoolchains.com/m68k-elf/ GCC m68k-elf page]
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/SIERRA_Compiler SIERRA Compiler]
+* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/TS2_FPGA/c_example c_example]
+* [https://github.com/douggilliland/Linux-68k/tree/master/TS2/SDCard SDCard] - Test SD Card reads
+* [https://github.com/douggilliland/Linux-68k/tree/master/TS2/ExtRAMTest ExtRAMTest] - Test the 1MB External SRAM on the RETRO-EP4CE15 card
+* [https://github.com/douggilliland/Linux-68k/tree/master/TS2/c_example c_example] - Code example
+* [https://sourceware.org/binutils/docs/binutils/objcopy.html objcopy docs]
+* [https://github.com/douggilliland/Retro-Computers/blob/master/PC%20Tools/srecord/srecord-1.64.pdf srecord docs]
+** p 26 is the docs for srec_cat
 * [https://darkdust.net/writings/megadrive/crosscompiler Installing binutils and GCC as cross-compiler for the Motorolla 68000]
 * [https://github.com/llvm/llvm-project/tree/main/llvm/lib/Target/M68k The LLVM Compiler Infrastructure] - 68K backend
 ** [https://github.com/llvm/llvm-project/tree/main/llvm/lib/Target LLVM Project]
@@ -30,46 +59,6 @@
 ** [https://code.google.com/archive/p/m68k/downloads Linux toolchain for the MC68000 CPU - gcc] (Linux - uClinux/MC68000)
 * [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/EmuTOS EmuTOS]
 ** [https://sourceforge.net/projects/emutos/ EmuTOS] - Free operating system for Atari computers, and more
-
-
-===== TeeSide 2 BASIC =====
-
-* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/TS2_FPGA/ehbasic Lee Davidson's Enhanced BASIC]
-* [https://github.com/douggilliland/Retro-Computers/tree/master/68000/TS2_FPGA/TinyBASIC68 TinyBASIC68] - Gordon Brandly's Tiny BASIC v1.0
-** Copy/paste S1/S9 records from [https://github.com/douggilliland/Retro-Computers/blob/master/68000/MECB/tbi68k12/TBI68K.HEX TBI68K.HEX] into ACIA port
-** JUMP 0900 to run
-** [https://github.com/douggilliland/Retro-Computers/tree/master/68000/MECB/tbi68k12 Tiny Basic] from MECB
-** Includes LOAD and SAVE from/to the Serial port
-*** Type LOAD on VDU port
-* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/BASIC MANDLEBRT.BAS]
-
-===== TeeSide 2 C Compiler =====
-
-<video type="youtube">Fyjiv5ZqpRY</video>
-
-* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/GCC_m68k-elf-toolchain GCC_m68k-elf-toolchain]
-** [https://github.com/douggilliland/Retro-Computers/blob/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/toolchain.txt GCC Toolchain]
-** [https://gnutoolchains.com/m68k-elf/ GCC m68k-elf page]
-* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/SIERRA_Compiler SIERRA Compiler]
-* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/TS2_FPGA/c_example c_example]
-* [https://github.com/douggilliland/Linux-68k/tree/master/TS2/SDCard SDCard] - Test SD Card reads
-* [https://github.com/douggilliland/Linux-68k/tree/master/TS2/ExtRAMTest ExtRAMTest] - Test the 1MB External SRAM on the RETRO-EP4CE15 card
-* [https://github.com/douggilliland/Linux-68k/tree/master/TS2/c_example c_example] - Code example
-* [https://sourceware.org/binutils/docs/binutils/objcopy.html objcopy docs]
-* [https://github.com/douggilliland/Retro-Computers/blob/master/PC%20Tools/srecord/srecord-1.64.pdf srecord docs]
-** p 26 is the docs for srec_cat
-
-===== TeeSide 2 Assembly =====
-
-* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/vasm vasm]
-* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/as68k as68k]
-* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/Easy68K Easy68K]
-* [http://tigcc.ticalc.org/doc/gnuasm.html The GNU Assembler]
-* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/TS2_FPGA/testser testser]
-* [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/68000_Assembly_Code/FizzBuzz FizzBuzz assembly code]
-
-===== TeeSide 2 Operating Systems =====
-
 * [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Dev%20Tools/CPM-68k CPM-68k]
 ** [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/Docs/CPM-68K CPM-68k docs]
 ** [https://github.com/dwildie/cpm-68k cpm-68k]
