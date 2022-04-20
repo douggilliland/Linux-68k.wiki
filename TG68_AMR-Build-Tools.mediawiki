@@ -50,7 +50,7 @@ Several Operating Systems
 * [https://github.com/douggilliland/Retro-Computers/tree/7ce0358bcddc7edb204a87fba47e80a591d9d570/68000/EmuTOS EmuTOS]
 ** [https://sourceforge.net/projects/emutos/ EmuTOS] - Free operating system for Atari computers, and more
 
-= CP/M-68 Operating System =
+== CP/M-68 Operating System ==
 
 Porting the CP/M-68 Operating System
 
