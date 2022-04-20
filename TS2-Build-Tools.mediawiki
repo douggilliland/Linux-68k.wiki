@@ -9,14 +9,14 @@
 * [https://github.com/douggilliland/Retro-Computers/tree/master/68000/Dev%20Tools/GCC_m68k-elf-toolchain Instructions to build GCC cross tools]
 * [https://github.com/douggilliland/Linux-68k/tree/master/TS2 TS2 Software]
 
-== C Compilers ==
+= C Compilers =
 
 * [https://darkdust.net/writings/megadrive/crosscompiler Installing binutils and GCC as cross-compiler for the Motorolla 68000]
 * [https://github.com/llvm/llvm-project/tree/main/llvm/lib/Target/M68k The LLVM Compiler Infrastructure] - 68K backend
 ** [https://github.com/llvm/llvm-project/tree/main/llvm/lib/Target LLVM Project]
 ** [https://llvm.org/docs/GettingStarted.html#getting-started-with-llvm Getting Started with LLVM]
 
-== Operating Systems ==
+= Operating Systems =
 
 * [https://www.bigmessowires.com/2014/11/06/building-uclinux-for-a-68000-target/ Building uClinux for a 68000 Target]
 ** [https://sourceforge.net/projects/uclinux/ uClinux Sourceforge]
