@@ -31,7 +31,7 @@
 
 <img src="https://raw.githubusercontent.com/douggilliland/Retro-Computers/master/68000/ReferenceDesigns/MECB/MECB-02.jpg"></img>
 
-== Useful Pages ==
+= Useful Pages =
 
 * [https://sourceware.org/binutils/docs/binutils/objcopy.html objcopy docs]
 * [https://github.com/douggilliland/Retro-Computers/blob/master/PC%20Tools/srecord/srecord-1.64.pdf srecord docs]
@@ -42,7 +42,7 @@
 * [https://github.com/douggilliland/Retro-Computers/tree/master/68000/ReferenceDesigns/MECB MECB] Motorola Educational Computer Board
 * [https://franke.ms/cex GodBolt 68k C Compiler]
 
-== 68000 Books ==
+= 68000 Books =
 
 * [https://archive.org/details/68000microproces00trie The 68000 microprocessor : architecture, software, and interfacing techniques by Triebel, Walter A; Avtar Singh]
 * [https://archive.org/details/Mastering_the_68000_Microprocessor Mastering the 68000 Microprocessor by Johnson]
