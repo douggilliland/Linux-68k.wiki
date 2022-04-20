@@ -2,6 +2,11 @@
 
 * [https://github.com/douggilliland/Linux-68k/tree/master/pdp8 PDP-8 Software]
 
+= Build Environment =
+
+* Using a [https://linuxmint.com/ Linux (Mint)] [https://www.virtualbox.org/ VirtualBox] under Windows 10 to develop code for the PDP-8
+* Could not get Shared Folder transfers to work to the Windows machine so transferring build through this repo
+
 == PDP-8 Software - Almy Build ==
 
 * [https://hackaday.io/project/179357-pdp-8-fpga PDP-8 FPGA] - Hackaday Project page (Almy build)
