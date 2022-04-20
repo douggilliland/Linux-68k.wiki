@@ -29,6 +29,15 @@ These are tools for developing software for the AMR_68 design
 * [https://hackaday.io/project/174679-68k-cpu-with-frame-buffer-on-fpga Hackaday page]
 * [https://github.com/douggilliland/Linux-68k/wiki/68000-Software-Development-Toolchain#68000-books 68000 Books]
 
+= CP/M-68 Operating System =
+
+* [http://cpm.z80.de/download/68kv1_3.zip CP/M-68 zip]
+* [http://cpm.z80.de/manuals/sys68k-m.zip CP/M-68 System Guide]
+** [https://hackaday.io/project/28504-reverse-engineering-soneplex-spx-mpu-sbc/log/71892-port-cpm-68k-to-mpu302-part-1 Port CP/M-68K to MPU302, part 1]
+** [https://hackaday.io/project/28504-reverse-engineering-soneplex-spx-mpu-sbc/log/71982-port-cpm-68k-to-mpu302-part-2 Port CP/M-68K to MPU302, part 2]
+** [https://hackaday.io/project/28504-reverse-engineering-soneplex-spx-mpu-sbc/log/72027-port-cpm-68k-to-mpu302-part-3 Port CP/M-68K to MPU302, part 3]
+** [https://hackaday.io/project/28504-reverse-engineering-soneplex-spx-mpu-sbc/log/72131-port-cpm-68k-to-mpu302-part-4 Port CP/M-68K to MPU302, part 4]
+
 = Build Environment =
 
 * Using a [https://linuxmint.com/ Linux (Mint)] [https://www.virtualbox.org/ VirtualBox] under Windows 10 to develop code for the PDP-8
