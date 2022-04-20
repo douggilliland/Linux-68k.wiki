@@ -33,6 +33,7 @@ These are tools for developing software for the AMR_68 design
 
 * [http://cpm.z80.de/download/68kv1_3.zip CP/M-68 zip]
 * [http://cpm.z80.de/manuals/sys68k-m.zip CP/M-68 System Guide]
+* [https://hackaday.io/project/28504-reverse-engineering-soneplex-spx-mpu-sbc Reverse Engineering Soneplex SPX-MPU SBC]
 ** [https://hackaday.io/project/28504-reverse-engineering-soneplex-spx-mpu-sbc/log/71892-port-cpm-68k-to-mpu302-part-1 Port CP/M-68K to MPU302, part 1]
 ** [https://hackaday.io/project/28504-reverse-engineering-soneplex-spx-mpu-sbc/log/71982-port-cpm-68k-to-mpu302-part-2 Port CP/M-68K to MPU302, part 2]
 ** [https://hackaday.io/project/28504-reverse-engineering-soneplex-spx-mpu-sbc/log/72027-port-cpm-68k-to-mpu302-part-3 Port CP/M-68K to MPU302, part 3]
