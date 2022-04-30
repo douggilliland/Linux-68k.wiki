@@ -1,7 +1,4 @@
 == PDP-11 Software Development Toolchain ==
 
-* [https://github.com/douggilliland/Linux-68k/tree/master/vasm vasm PDP-11 Assembler]
-** Built under Linux in VirtualBox
-** [http://sun.hasenbraten.de/vasm/ vasm docs]
 * Native C Compiler runs on target
 * [https://github.com/douggilliland/Linux-68k/tree/master/DiskBuilds PDP-11 Disk Images]
