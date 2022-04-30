@@ -6,7 +6,6 @@ GCC Toolchains for compiling/assembling code:
 
 * [[68000 Software Development Toolchain|68000]]
 * [[PDP-8 Software Development Toolchain|PDP-8]]
-* [[PDP-11 Software Development Toolchain|PDP-11]]
 
 = Build Environment =
 
