@@ -4,6 +4,7 @@
 
 GCC Toolchains for compiling/assembling code:
 
+* 6800
 * [[68000 Software Development Toolchain|68000]]
 * [[PDP-8 Software Development Toolchain|PDP-8]]
 
